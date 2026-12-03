@@ -1,0 +1,9 @@
+Changes over r5.10:
+- Slightly increased default snowfall particle opacity
+- Fixed shaders not working on Apple silicon devices
+- Fixed shaders not working with the Voxy mod installed in newer Minecraft versions
+- Fixed sun reflections looking worse with Physics mod installed when using the Unbound style of water
+- Fixed level of detail for textures inside world-space reflections looking incorrect. Thanks to SpacEagle17
+- Ender dragon detection will now correctly use the newer method in older Minecraft versions when using the Iris Additions mod
+- More shader settings now use the real-time settings feature of Iris or the Iris Additions mod
+- A few tiny internal changes
